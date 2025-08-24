@@ -1,0 +1,12 @@
+import random
+
+animals = ["dog", "cat", "rabbit", "turtle", "bird"]
+food = ["banana", "apple", "orange", "grape", "watermelon"]
+verbs = ["run", "jump", "swim", "fly", "sing"]
+
+for i in range(10):
+    animal = random.choice(animals)
+    food_item = random.choice(food)
+    action = random.choice(verbs)
+
+    print(f"The {animal} likes to {action} and eat {food_item}.")
